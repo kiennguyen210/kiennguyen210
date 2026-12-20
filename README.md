@@ -8,11 +8,16 @@
 
 ## 👋 About Me
 
-Graduate of Foreign Trade University (International Business Administration) with three years of assistant experience across F&B and Investment Finance, fostering a strong business and operational mindset. Currently working in Data Analysis and Business Intelligence within the Fintech sector, with 1 year of hands-on experience in data analysis, business reporting, and dashboard development. Proficient in SQL, Power BI, Python, and Advanced Excel, combining strong business acumen with data-driven problem-solving capabilities.
+Data Analyst at BUFF Fintech and Foreign Trade University graduate (International Business Administration) with 4+ years of experience across Fintech, F&B and Investment Finance. Primarily responsible for analytical reports and dashboards for Leadership, Finance, Marketing and Product teams, from problem framing to actionable recommendations. Proficient in SQL, Power BI, Python and Advanced Excel, combining strong business acumen with data-driven problem-solving. Seeking to grow in the banking industry, using data to advise leadership on strategic decisions.
 
 ---
 
 ## 📊 Featured Projects
+
+### [Corporate Loan Portfolio Analysis For AIV Bank (Team Project) | Power BI, DAX & Power Query](https://github.com/kiennguyen210/eda-conquer-mod2-2026-datalyst)
+Analyzing 333K+ loan balance records (31K+ contracts, 10K corporate customers) to evaluate the corporate lending portfolio across loan outstanding, profitability (NII, TOI) and credit quality (OD2, OD3-5), with a 4-page Power BI dashboard and recommendations on large-loan monitoring and segment-level NIM and NPL tracking.
+
+---
 
 ### [Measuring Player Retention Through Game Design | Python, Machine Learning](https://github.com/kiennguyen210/Machine-Learning-Measuring-Player-Retention-Through-Game-Design)
 The project performs in-depth data analysis (including exploratory analysis, Chi-square statistical testing, Bootstrapped Confidence Intervals, and logistic regression modeling) on the data from an A/B test.
@@ -41,27 +46,23 @@ Applying the RFM model built with Python to segment customers and recommend appr
 
 ## 🛠️ Technical Skills
 
-- **SQL:** JOIN, CTE, Aggregate & Window Functions.
-- **PowerBI:** Power Query (Dax & M code), Design Report & Dashboard.
-- **Python:** Pandas, Numpy, Matplotlib, Seaborn, Sklearn.
-- **MS Office:** Word, Excel, PowerPoint, Outlook.
-- **Statistics & Analytics:** Hypothesis Testing, A/B Testing.
-- **Machine Learning:** Classification, Clustering.
+- **Data Querying & Processing:** SQL (SQL Server, PostgreSQL, BigQuery; CTE, Window Functions, Query Optimization), Python (Pandas, NumPy), Advanced Excel.
+- **BI & Visualization:** Power BI (Power Query, DAX, Data Modeling), Metabase; Firebase, Airbridge.
+- **Analytics:** Growth & UA Analytics, KPI/OKR Tracking, Funnel, Cohort & Retention, Segmentation, A/B Testing.
 
 ## 🛠️ Soft Skills
 
-- **Mindset:** Business Mindset, Problem Solving, Storytelling, Design Thinking.
-- **Languague:** English Proficiency.
-
+- **Mindset:** Business Mindset, Problem Solving, Data Storytelling.
+- **Language:** English Proficiency.
 
 ---
 
 ## 🎓 Education & Certifications
 
-**International Business Administration** – Foreign Trade University
+**International Business Administration** – Foreign Trade University (2018 – 2022)
 - **Relevant Social Activities:** President of MC and Fashion Club Gen 12 (2020 - 2021)
 
 **Certifications**  
-- **Hackerrank**: SQL Advanced ([Link](https://www.hackerrank.com/certificates/iframe/fd0a6da3cd39)) , SQL Intermediate ([Link](https://www.hackerrank.com/certificates/iframe/591bbd962532)) , Python ([Link](https://www.hackerrank.com/certificates/iframe/d05f2ed4d8db)), Problem Solving Intermediate ([Link](https://www.hackerrank.com/certificates/iframe/4b135fce8a5d)).
-- **Datacamp**: Equivalent certifications for SQL, PowerBI, Python & Machine Learning.
-
+- **AI Viet Nam (AIO)**: Excel ([Link](https://learning.aivietnam.edu.vn/certificate/45685503/)), Power BI ([Link](https://learning.aivietnam.edu.vn/certificate/64735570/)), SQL ([Link](https://learning.aivietnam.edu.vn/certificate/50515620/)).
+- **Hackerrank**: SQL Advanced ([Link](https://www.hackerrank.com/certificates/iframe/fd0a6da3cd39)), SQL Intermediate ([Link](https://www.hackerrank.com/certificates/iframe/591bbd962532)), Python ([Link](https://www.hackerrank.com/certificates/iframe/d05f2ed4d8db)), Problem Solving Intermediate ([Link](https://www.hackerrank.com/certificates/iframe/4b135fce8a5d)).
+- **Datacamp**: SQL, Power BI, Python.
