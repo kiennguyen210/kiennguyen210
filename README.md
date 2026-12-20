@@ -59,7 +59,7 @@ Applying the RFM model built with Python to segment customers and recommend appr
 
 ## 🎓 Education & Certifications
 
-**International Business Administration** – Foreign Trade University (2018 – 2022)
+**International Business Administration** – Foreign Trade University (2018 - 2022)
 - **Relevant Social Activities:** President of MC and Fashion Club Gen 12 (2020 - 2021)
 
 **Certifications**  
